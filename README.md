@@ -1,5 +1,16 @@
 ## Hi there 👋
 
+#### Languages
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>&nbsp;
+<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white"/>&nbsp;
+<img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white"/>
+
+
+
+[![Solved.ac 프로필](http://mazassumnida.wtf/api/v2/generate_badge?boj=nari3040)](https://solved.ac/nari3040)
+
+
 <!--
 **NAri3040/NAri3040** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
